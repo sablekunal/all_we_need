@@ -1,8 +1,8 @@
 ---
 title: "Sandscale"
 link: "https://sandscale.dev"
-description: "Firecracker microVM sandboxes and cloud workspaces for AI coding agents, with a remote MCP server, per-tool policies and an audit log"
-tags: ["ai", "developer-tools", "security", "cloud-providers"]
+description: "Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory."
+tags: ["ai", "developer-tools", "cloud-providers"]
 date: "2026-11-28"
 screenshot: "https://sandscale.dev/og.png"
 ---
