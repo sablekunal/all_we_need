@@ -40,3 +40,8 @@ Thank you for your interest in contributing! **All We Need** is a community-driv
 ## License
 
 By contributing, you agree that your contributions will be licensed under the MIT License.
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JavaScript/TypeScript bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
